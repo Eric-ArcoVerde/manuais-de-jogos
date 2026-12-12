@@ -1,0 +1,47 @@
+{
+  "gerado_em": "2026-12-12T01:22:09.572Z",
+  "jogos": [
+    {
+      "nome": "Colmeia Real",
+      "slug": "colmeia-real",
+      "jogadores_min": 2,
+      "jogadores_max": 4,
+      "duracao_min": 30,
+      "complexidade": "facil",
+      "descricao": "Junte mel, flores e abelhas operárias para construir a colmeia mais doce.",
+      "dono": "Fulano",
+      "video": "https://example.com/video-colmeia",
+      "manual_pdf": "https://example.com/manual-colmeia.pdf",
+      "notebooklm": "https://example.com/notebook-colmeia",
+      "imagem": "img/colmeia-real.svg"
+    },
+    {
+      "nome": "Expresso da Meia-Noite",
+      "slug": "expresso",
+      "jogadores_min": 3,
+      "jogadores_max": 6,
+      "duracao_min": 60,
+      "complexidade": "medio",
+      "descricao": "Ligue cidades com trilhos e cumpra contratos secretos antes do \"último apito\".",
+      "dono": "Ciclana",
+      "video": "https://example.com/video-expresso",
+      "manual_pdf": null,
+      "notebooklm": "https://example.com/notebook-expresso",
+      "imagem": null
+    },
+    {
+      "nome": "Abismo de Cristal",
+      "slug": "abismo-de-cristal",
+      "jogadores_min": 1,
+      "jogadores_max": 4,
+      "duracao_min": 120,
+      "complexidade": "dificil",
+      "descricao": "Explore cavernas e gerencie recursos escassos numa campanha cooperativa.",
+      "dono": "",
+      "video": null,
+      "manual_pdf": "https://example.com/manual-abismo.pdf",
+      "notebooklm": null,
+      "imagem": null
+    }
+  ]
+}

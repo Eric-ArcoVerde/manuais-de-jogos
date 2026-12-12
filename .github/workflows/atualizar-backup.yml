@@ -1,0 +1,38 @@
+# Atualiza o backup offline (data/jogos.json) a partir da planilha.
+# Rodar manualmente: aba Actions → "Atualizar backup" → Run workflow.
+name: Atualizar backup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Gerar data/jogos.json
+        run: node scripts/atualizar-backup.mjs
+
+      - name: Commitar se mudou
+        run: |
+          # Ignora a linha "gerado_em" (muda sempre); só commita se algum jogo mudou.
+          if ! git diff -U0 -- data/jogos.json | grep '^[+-] ' | grep -vq '"gerado_em"'; then
+            echo "Nenhum jogo mudou; nada para commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jogos.json
+          git commit -m "Atualiza backup offline dos jogos"
+          git push

@@ -1,0 +1,4 @@
+nome,slug,jogadores_min,jogadores_max,duracao_min,complexidade,descricao,video,manual_pdf,notebooklm,dono,imagem,disponivel
+Colmeia Real,,2,4,30,facil,"Junte mel, flores e abelhas operárias para construir a colmeia mais doce.",https://example.com/video-colmeia,https://example.com/manual-colmeia.pdf,https://example.com/notebook-colmeia,Fulano,img/colmeia-real.svg,sim
+Expresso da Meia-Noite,expresso,3,6,60,médio,"Ligue cidades com trilhos e cumpra contratos secretos antes do ""último apito"".",https://example.com/video-expresso,,https://example.com/notebook-expresso,Ciclana,,sim
+Abismo de Cristal,,1,4,120,dificil,Explore cavernas e gerencie recursos escassos numa campanha cooperativa.,,https://example.com/manual-abismo.pdf,,,,sim

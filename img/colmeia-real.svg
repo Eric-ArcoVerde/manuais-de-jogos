@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="favo" width="60" height="104" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 17 L60 52 L30 69 L0 52 L0 17 Z M30 69 L30 104" fill="none" stroke="#7a4b00" stroke-width="4"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#e3a42b"/>
+  <rect width="640" height="360" fill="url(#favo)"/>
+  <rect x="150" y="120" width="340" height="120" rx="18" fill="#2b1a00" opacity="0.85"/>
+  <text x="320" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="#ffd77a">Colmeia Real</text>
+</svg>

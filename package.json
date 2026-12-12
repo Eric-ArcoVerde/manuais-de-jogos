@@ -1,0 +1,12 @@
+{
+  "name": "manuais-de-jogos",
+  "private": true,
+  "type": "module",
+  "description": "Site da noite de board games. Node só é usado para o script de backup.",
+  "scripts": {
+    "backup": "node scripts/atualizar-backup.mjs"
+  },
+  "devDependencies": {
+    "papaparse": "5.7.1"
+  }
+}

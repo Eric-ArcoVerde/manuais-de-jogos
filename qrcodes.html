@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>QR codes para imprimir — Noite de Board Games</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/qrcodes.css">
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.7.1/papaparse.min.js"
+          integrity="sha384-1p3fY0k54nd9NrUVt6Rvs3KpSxbtCo+IPIVV25jLrbd1J1YpXDZtyW32BkVBMHeC"
+          crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@2.0.4/dist/qrcode.js"
+          integrity="sha384-e9EFD6BGC90bkW9aDV5xbbBfzwN7G8YImHao2lfLVKV/hPB0E0go+H3I64h7oHtA"
+          crossorigin="anonymous" defer></script>
+  <script type="module" src="js/qrcodes.js"></script>
+</head>
+<body>
+  <!-- Tudo com .so-tela some na impressão; só as etiquetas vão para o papel. -->
+  <header class="topo so-tela">
+    <h1>QR codes das caixas</h1>
+    <p class="topo__subtitulo">Imprima em A4, recorte e cole na caixa de cada jogo.</p>
+  </header>
+
+  <main>
+    <div class="qr-acoes so-tela">
+      <button type="button" id="botao_imprimir" class="botao botao--primario" disabled>Imprimir</button>
+      <a class="botao" href="./">Voltar para o site</a>
+    </div>
+
+    <div id="aviso_site_url" class="qr-alerta so-tela" role="alert" hidden></div>
+    <p id="destino_qr" class="qr-destino so-tela" hidden></p>
+    <p id="aviso_origem" class="origem so-tela" role="status" hidden></p>
+    <div id="estado_qr" class="so-tela" aria-live="polite"></div>
+
+    <section id="etiquetas" class="etiquetas" aria-label="Etiquetas para imprimir" aria-busy="true"></section>
+  </main>
+</body>
+</html>

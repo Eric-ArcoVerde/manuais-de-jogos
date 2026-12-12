@@ -1,0 +1,409 @@
+/* Mobile-first, tema escuro por padrão (mesa com pouca luz). */
+
+:root {
+  color-scheme: dark;
+  --fundo: #0d0d0f;
+  --superficie: #1f1f23;
+  --superficie-2: #2c2c32;
+  --borda: #333338;
+  --borda-card: #4a4a52;
+  --sombra-card: 0 6px 18px rgb(0 0 0 / 0.55);
+  --texto: #ededed;
+  --texto-suave: #b3b3b3;
+  --destaque: #f5b942;
+  --destaque-texto: #1a1400;
+  --aviso-fundo: #3a2f12;
+  --aviso-texto: #f3dfa8;
+  --raio: 14px;
+  --espaco: 1rem;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --fundo: #e8e3d8;
+    --superficie: #ffffff;
+    --superficie-2: #f1ede4;
+    --borda: #d6cdbb;
+    --borda-card: #bfb39b;
+    --sombra-card: 0 4px 14px rgb(70 50 10 / 0.16);
+    --texto: #1c1b19;
+    --texto-suave: #55524b;
+    --destaque: #9a5b00;
+    --destaque-texto: #ffffff;
+    --aviso-fundo: #fff1cc;
+    --aviso-texto: #4d3a00;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Garante que [hidden] vença display:flex/grid dos componentes. */
+[hidden] {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+}
+
+/* ---------- topo ---------- */
+
+.topo {
+  padding: calc(var(--espaco) * 1.5) var(--espaco) var(--espaco);
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.topo__subtitulo {
+  margin: 0.35rem 0 0;
+  color: var(--texto-suave);
+}
+
+main {
+  padding: 0 var(--espaco) calc(var(--espaco) * 2);
+}
+
+.origem {
+  margin: 0 0 var(--espaco);
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+  background: var(--aviso-fundo);
+  color: var(--aviso-texto);
+  font-size: 0.9rem;
+}
+
+/* ---------- filtros ---------- */
+
+.filtros {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 var(--espaco);
+  padding: var(--espaco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: var(--superficie);
+}
+
+.filtro {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.filtro__titulo {
+  padding: 0;
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.stepper__botao {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--borda-card);
+  border-radius: 50%;
+  background: var(--superficie-2);
+  color: var(--texto);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.stepper__botao[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.stepper__valor {
+  min-width: 5.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.95rem;
+  border: 1px solid var(--borda-card);
+  border-radius: 999px;
+  background: var(--superficie-2);
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* input invisível mas focável e lido por leitores de tela */
+.chip input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.chip:has(input:checked) {
+  border-color: var(--destaque);
+  background: var(--destaque);
+  color: var(--destaque-texto);
+}
+
+.chip:has(input:focus-visible) {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+}
+
+.botao--limpar {
+  justify-self: start;
+  min-height: 44px;
+}
+
+.contador {
+  margin: 0 0 var(--espaco);
+  color: var(--texto-suave);
+  font-weight: 600;
+}
+
+.contador:empty {
+  display: none;
+}
+
+/* ---------- lista de cards ---------- */
+
+.jogos {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 700px) {
+  .jogos {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+
+  .topo,
+  main {
+    max-width: 1200px;
+    margin-inline: auto;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid var(--borda-card);
+  border-radius: var(--raio);
+  background: var(--superficie);
+  box-shadow: var(--sombra-card);
+  scroll-margin-top: var(--espaco);
+  transition: border-color 0.4s, box-shadow 0.4s;
+}
+
+/* O card recebe foco só para leitores de tela; o destaque visual é o abaixo. */
+.card:focus {
+  outline: none;
+}
+
+/* Jogo aberto pelo QR (/#slug): destaque por ~2s. */
+.card--destaque {
+  border-color: var(--destaque);
+  box-shadow: 0 0 0 4px var(--destaque), var(--sombra-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
+
+.card__capa {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--superficie-2);
+}
+
+.card__capa--vazia {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 5;
+  color: rgb(255 255 255 / 0.85);
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.card__corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: var(--espaco);
+}
+
+.card__nome {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+
+.card__info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.card__descricao,
+.card__dono {
+  margin: 0;
+}
+
+.card__dono {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.card__acoes {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.card__duvida {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.card__duvida small {
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ---------- botões ---------- */
+
+.botao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background: var(--superficie-2);
+  color: var(--texto);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  border-color: var(--destaque);
+}
+
+.botao:active {
+  background: var(--borda);
+}
+
+/* ---------- estados ---------- */
+
+.aviso-estado {
+  display: grid;
+  justify-items: center;
+  gap: var(--espaco);
+  padding: calc(var(--espaco) * 2) var(--espaco);
+  border: 1px dashed var(--borda);
+  border-radius: var(--raio);
+  text-align: center;
+}
+
+.aviso-estado p {
+  margin: 0;
+  max-width: 32ch;
+}
+
+.card--esqueleto .card__capa {
+  aspect-ratio: 16 / 5;
+}
+
+.esqueleto-linha {
+  height: 1rem;
+  border-radius: 6px;
+  background: var(--superficie-2);
+}
+
+.esqueleto-linha--titulo {
+  width: 60%;
+  height: 1.4rem;
+}
+
+.esqueleto-linha--curta {
+  width: 40%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card--esqueleto {
+    animation: pulsar 1.2s ease-in-out infinite alternate;
+  }
+
+  @keyframes pulsar {
+    to {
+      opacity: 0.55;
+    }
+  }
+}

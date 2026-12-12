@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Escolha um jogo para o seu grupo, aprenda as regras e tire dúvidas durante a partida.">
+  <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#e8e3d8" media="(prefers-color-scheme: light)">
+  <title>Noite de Board Games 🎲</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.7.1/papaparse.min.js"
+          integrity="sha384-1p3fY0k54nd9NrUVt6Rvs3KpSxbtCo+IPIVV25jLrbd1J1YpXDZtyW32BkVBMHeC"
+          crossorigin="anonymous" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <h1>Noite de Board Games 🎲</h1>
+    <p class="topo__subtitulo">Escolha um jogo, aprenda em minutos e tire dúvidas na hora.</p>
+  </header>
+
+  <main>
+    <!-- IDs da página usam "_": slugs de jogos só têm letras, números e "-", então nunca colidem. -->
+    <p id="aviso_origem" class="origem" role="status" hidden></p>
+
+    <form id="painel_filtros" class="filtros" aria-label="Filtrar jogos">
+      <div class="filtro">
+        <span class="filtro__titulo" id="rotulo_jogadores">Somos quantos?</span>
+        <div class="stepper" role="group" aria-labelledby="rotulo_jogadores">
+          <button type="button" class="stepper__botao" data-passo="-1" aria-label="Menos uma pessoa">−</button>
+          <output class="stepper__valor" data-valor-jogadores aria-live="polite">Qualquer</output>
+          <button type="button" class="stepper__botao" data-passo="1" aria-label="Mais uma pessoa">+</button>
+        </div>
+      </div>
+
+      <fieldset class="filtro">
+        <legend class="filtro__titulo">Tempo disponível</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="tempo" value="30">≤30 min</label>
+          <label class="chip"><input type="radio" name="tempo" value="60">≤60 min</label>
+          <label class="chip"><input type="radio" name="tempo" value="qualquer" checked>Qualquer</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="filtro">
+        <legend class="filtro__titulo">Complexidade</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="complexidade" value="facil">🟢 Fácil</label>
+          <label class="chip"><input type="checkbox" name="complexidade" value="medio">🟡 Médio</label>
+          <label class="chip"><input type="checkbox" name="complexidade" value="dificil">🔴 Difícil</label>
+        </div>
+      </fieldset>
+
+      <button type="button" class="botao botao--limpar" data-limpar hidden>Limpar filtros</button>
+    </form>
+
+    <p id="contador_jogos" class="contador" aria-live="polite"></p>
+    <p id="aviso_ancora" class="origem" role="status" hidden></p>
+    <div id="aviso_lista"></div>
+    <section id="lista_jogos" class="jogos" aria-label="Jogos" aria-busy="true"></section>
+  </main>
+</body>
+</html>
