@@ -7,8 +7,8 @@
 export const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQt9K-TivJ-He8m1IFMsXE86BEbQv8OCWoE40DT9ASOHY-vFM_5SO9opBLExMAjODKEEcg975I4a4bp/pub?gid=0&single=true&output=csv';
 
 // Endereço final do site no GitHub Pages, usado nos QR codes.
-// Ex.: 'https://seu-usuario.github.io/manuais-de-jogos/'
-export const SITE_URL = 'https://SEU-USUARIO.github.io/manuais-de-jogos/';
+// Se mudar, reimprima os QR codes.
+export const SITE_URL = 'https://eric-arcoverde.github.io/manuais-de-jogos/';
 
 // Backup offline gerado por scripts/atualizar-backup.mjs
 export const JSON_BACKUP_URL = 'data/jogos.json';
