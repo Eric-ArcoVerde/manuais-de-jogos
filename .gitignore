@@ -1,1 +1,4 @@
 node_modules/
+
+# CSV de teste local (todos os jogos visíveis) — não vai para o site
+data/teste-local.csv

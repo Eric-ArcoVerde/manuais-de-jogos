@@ -10,7 +10,7 @@ Resultado: `pesquisa/<AAAA-MM-nome-do-lote>/planilha.csv`, pronto para importar 
 ## 1. Combinar as regras com o usuário (antes de pesquisar)
 
 Pergunte (AskUserQuestion), a não ser que ele já tenha dito:
-- `disponivel` dos novos jogos: `nao` (padrão: ele libera os que forem à festa) ou `sim`.
+- Os novos jogos entram escondidos (`disponivel` = FALSE, caixa de seleção desmarcada na planilha); ele marca os que forem à festa. O site aceita TRUE/VERDADEIRO/sim como disponível.
 - Expansões entram como linhas próprias? (padrão da 1ª leva: sim)
 - Nome a usar em `dono` para cada usuário da Ludopedia (ex.: gustavohperez77 → "Gustavo", biazottoj → "João Biazotto").
 
@@ -53,4 +53,5 @@ Ele usa a mesma validação do site, gera slugs explícitos (QR estáveis), marc
 A conta conectada ao Drive pode não ter permissão de edição; nesse caso o usuário importa:
 - Planilha vazia: Arquivo → Importar → Upload → `planilha.csv` → **Substituir a página atual**; renomeie a aba para `jogos` se preciso.
 - Planilha já com jogos: **Anexar à página atual** e depois apague a linha de cabeçalho repetida que entra no meio.
+- A coluna `disponivel` é caixa de seleção: depois de importar, selecione as células novas dessa coluna e use Inserir → Caixa de seleção (FALSE vira caixa desmarcada).
 - Depois: rodar `npm run backup` e commitar `data/jogos.json`.

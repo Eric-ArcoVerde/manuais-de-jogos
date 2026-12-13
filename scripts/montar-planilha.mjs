@@ -6,7 +6,7 @@
 // A pasta deve ter:
 //   ludopedia.json   → { jogos: [[ludopedia, nome, dono, jmin, jmax, duracao, peso, expansao, ano, capa_id], ...] }
 //   pesquisa-*.json  → resultados do agente pesquisador-jogos (.claude/agents/pesquisador-jogos.md)
-// E gera: planilha.csv (todos com disponivel = nao, para você liberar os que forem à festa).
+// E gera: planilha.csv (todos com disponivel = FALSE, caixa desmarcada, para você liberar os que forem à festa).
 
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -71,7 +71,8 @@ const linhas = ludopedia.map(([id, nome, dono, jmin, jmax, duracao, peso, expans
     notebooklm: '',
     dono,
     imagem: capa ? CAPA(capa) : '',
-    disponivel: 'nao',
+    // FALSE vira caixa de seleção desmarcada na planilha (Inserir → Caixa de seleção).
+    disponivel: 'FALSE',
     // Colunas extras: o site ignora, mas ajudam a revisar na planilha.
     manual_pdf_en: p.manual_pdf_en || '',
     video_titulo: p.video_titulo ? `${p.video_titulo} (${p.video_canal || '?'})` : '',

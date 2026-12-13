@@ -8,7 +8,8 @@ export const COMPLEXIDADES = ['facil', 'medio', 'dificil'];
 
 const COLUNAS_OBRIGATORIAS = ['nome', 'jogadores_min', 'jogadores_max', 'duracao_min'];
 const COLUNAS_URL = ['video', 'manual_pdf', 'notebooklm', 'imagem'];
-const DISPONIVEL_SIM = ['sim', 's', 'yes', 'y'];
+// Texto (sim/s/yes) ou caixa de seleção do Google Sheets, que vai para o CSV como TRUE.
+const DISPONIVEL_SIM = ['sim', 's', 'yes', 'y', 'true', 'verdadeiro'];
 
 // ---------- utilitários ----------
 
