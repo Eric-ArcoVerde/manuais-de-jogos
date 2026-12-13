@@ -46,7 +46,9 @@ Se o tipo `pesquisador-jogos` ainda não estiver disponível na sessão (arquivo
 node scripts/montar-planilha.mjs pesquisa/<lote>
 ```
 
-Ele usa a mesma validação do site, gera slugs explícitos (QR estáveis), marca `disponivel = nao` e acrescenta colunas extras de revisão (`manual_pdf_en`, `video_titulo`, `ludopedia`, `notas`) que o site ignora. Leia os avisos; confira por amostragem alguns links de vídeo/manual. Diga ao usuário quantos ficaram sem vídeo/manual.
+Antes ou depois dos agentes, cruze os slugs com `https://www.boardgamesbot.com/sitemap-manuals.xml` (entradas `assets/games-library/<slug>/manual_pt_br.pdf`; use o link com `?raw=1`, que é o PDF direto; confira `%PDF` no início). Na 1ª leva isso achou 25 manuais PT que os agentes não tinham achado.
+
+Ele usa a mesma validação do site, gera slugs explícitos (QR estáveis), marca `disponivel = FALSE` e acrescenta colunas extras de revisão (`manual_pdf_en`, `video_titulo`, `ludopedia`, `notas`) que o site ignora. Leia os avisos; confira por amostragem alguns links de vídeo/manual. Diga ao usuário quantos ficaram sem vídeo/manual.
 
 ## 5. Importar na planilha (o usuário faz)
 

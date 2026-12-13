@@ -1,123 +1,123 @@
 [
- {
-  "ludopedia": "carcassonne",
-  "video": "https://www.youtube.com/watch?v=5otzb6P_nZQ",
-  "video_titulo": "Carcassonne - Regras - Aprenda e minutos",
-  "video_canal": "3DÜs",
-  "manual_pdf": "https://devir.com.br/wp-content/uploads/2015/09/carcassonne-b%c3%a1sico.pdf",
-  "manual_pdf_en": null,
-  "descricao": "Posicione peças de terreno e meeples para formar cidades, estradas e campos que rendem pontos.",
-  "complexidade": null,
-  "notas": "Manual PT-BR oficial da Devir (edição básica, regras revisadas)."
- },
- {
-  "ludopedia": "draftosaurus",
-  "video": "https://www.youtube.com/watch?v=VvGGBCyCnlg",
-  "video_titulo": "Draftosaurus - Regras - Aprenda em Minutos",
-  "video_canal": "3DÜs",
-  "manual_pdf": "https://www.comparajogos.com.br/f/uploads/short-url/hGnSpltH7S03Py5FyjqsYHMEfhM.pdf",
-  "manual_pdf_en": null,
-  "descricao": "Escolha dinossauros e monte seu zoológico, respeitando as regras de cada recinto, para somar mais pontos.",
-  "complexidade": null,
-  "notas": "PDF PT-BR hospedado no comparajogos.com.br (loja, não a editora); parece só a página de regras dos recintos, conferir se está completo. Jogo publicado no Brasil pela Meeple BR."
- },
- {
-  "ludopedia": "cat-and-the-tower",
-  "video": "https://www.youtube.com/watch?v=731VHP-ak2g",
-  "video_titulo": "O Gato e a Torre - Como Jogar",
-  "video_canal": "Romir Play House",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Cooperem para empilhar paredes e andares de papel numa torre e levar o gatinho até as estrelas sem derrubar tudo.",
-  "complexidade": null,
-  "notas": "Nenhum PDF de manual encontrado."
- },
- {
-  "ludopedia": "spyfall",
-  "video": "https://www.youtube.com/watch?v=bB1FUmSwuyM",
-  "video_titulo": "Spyfall - Como Jogar",
-  "video_canal": "Romir Play House",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Todos conhecem o local secreto, menos o espião. Façam perguntas para descobri-lo, ou ele tenta adivinhar o lugar.",
-  "complexidade": null,
-  "notas": "Edição brasileira pela PaperGames (segundo a busca). Sem PDF PT; só achado manual em inglês."
- },
- {
-  "ludopedia": "witchstone",
-  "video": "https://www.youtube.com/watch?v=qYi5fRl2yus",
-  "video_titulo": "Witchstone - Regras - Aprenda em Minutos",
-  "video_canal": "3DÜs",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Misture ingredientes e lance feitiços numa trilha de pedras para completar poções e acumular pontos de vitória.",
-  "complexidade": null,
-  "notas": "Edição brasileira pela Conclave. Sem PDF PT encontrado."
- },
- {
-  "ludopedia": "oak",
-  "video": "https://www.youtube.com/watch?v=l9BkCbvFwww",
-  "video_titulo": "Oak -  Regras e Gameplay (Ative Legendas KLINGON)",
-  "video_canal": "Covil dos Jogos",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Lidere uma ordem de druidas, alocando trabalhadores e cultivando carvalhos para ganhar mais pontos que os rivais.",
-  "complexidade": null,
-  "notas": "Lançamento brasileiro pela Grok Games. Sem PDF PT encontrado. Vídeo traz legendas ativáveis; conferir o idioma do áudio."
- },
- {
-  "ludopedia": "scout",
-  "video": "https://www.youtube.com/watch?v=kI86Yknl3-M",
-  "video_titulo": "Como jogar Scout (ver observação na descrição)",
-  "video_canal": "Sávio Explica",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Jogue sequências ou grupos mais fortes que os da mesa, ou recrute cartas, sem reordenar a mão. Vence quem pontuar mais",
-  "complexidade": null,
-  "notas": "Galápagos Jogos publica no Brasil. Vídeo diz 'ver observação na descrição' (pode ter ressalva de regra); conferir. Sem PDF PT encontrado."
- },
- {
-  "ludopedia": "tacta",
-  "video": "https://www.youtube.com/watch?v=T2Nh-pRNQ3o",
-  "video_titulo": "TACTA: Como Jogar e Regras Completas (Board Game)",
-  "video_canal": "Mesa Secreta",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Gire e sobreponha suas cartas para cobrir as formas dos rivais e proteger as suas. Vence quem tiver mais pontos visíveis",
-  "complexidade": null,
-  "notas": "Sem PDF PT encontrado; busca não confirmou editora brasileira nem edição 2025."
- },
- {
-  "ludopedia": "caiu-perdeu",
-  "video": "https://www.youtube.com/watch?v=mGOuXLhFJM0",
-  "video_titulo": "Como jogar Caiu Perdeu (\"Jenga\")",
-  "video_canal": "Sávio Explica",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Retire blocos de madeira da torre e empilhe no topo sem derrubá-la. Quem derruba, perde.",
-  "complexidade": null,
-  "notas": "Versão da Pais & Filhos (Jenga-like). Sem PDF; regras vêm no encarte da caixa."
- },
- {
-  "ludopedia": "odin",
-  "video": "https://www.youtube.com/watch?v=5lYjz1Uvp_w",
-  "video_titulo": "Regras - Odin (Como Jogar)",
-  "video_canal": "Casal dos Jogos",
-  "manual_pdf": null,
-  "manual_pdf_en": "https://helvetiq.com/media/hexaattachment/products/attachments/Odin_Rules_EN.pdf",
-  "descricao": "Baixe cartas maiores que as da mesa e livre-se delas primeiro, jogando uma carta a mais ou combinações mais altas.",
-  "complexidade": null,
-  "notas": "Edição brasileira pela PaperGames (segundo a busca); manual EN é da Helvetiq (original). Sem PDF PT."
- },
- {
-  "ludopedia": "taco-cat-goat-cheese-pizza-on-the-flip-side",
-  "video": "https://www.youtube.com/watch?v=3FpsL_VlmY4",
-  "video_titulo": "Taco Gato Cabra Queijo Pizza: ao Contrário - Como Jogar e Unboxing",
-  "video_canal": "Romir Play House",
-  "manual_pdf": "https://blueorangegames.eu/wp-content/uploads/2023/05/TacoBack-Rules-PT.pdf",
-  "manual_pdf_en": null,
-  "descricao": "Diga as cinco palavras na ordem e bata na pilha quando a carta combinar. O último a bater pega todas as cartas.",
-  "complexidade": null,
-  "notas": "Manual PT é de Portugal (Blue Orange, 'TacoBack'), não PT-BR; confere com a edição 'ao Contrário' pelo nome, mas conferir se as regras batem com a caixa. Vídeo da Romir Play House mostra unboxing da edição."
- }
+  {
+    "ludopedia": "carcassonne",
+    "video": "https://www.youtube.com/watch?v=5otzb6P_nZQ",
+    "video_titulo": "Carcassonne - Regras - Aprenda e minutos",
+    "video_canal": "3DÜs",
+    "manual_pdf": "https://devir.com.br/wp-content/uploads/2015/09/carcassonne-b%c3%a1sico.pdf",
+    "manual_pdf_en": null,
+    "descricao": "Posicione peças de terreno e meeples para formar cidades, estradas e campos que rendem pontos.",
+    "complexidade": null,
+    "notas": "Manual PT-BR oficial da Devir (edição básica, regras revisadas)."
+  },
+  {
+    "ludopedia": "draftosaurus",
+    "video": "https://www.youtube.com/watch?v=VvGGBCyCnlg",
+    "video_titulo": "Draftosaurus - Regras - Aprenda em Minutos",
+    "video_canal": "3DÜs",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/draftosaurus/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Escolha dinossauros e monte seu zoológico, respeitando as regras de cada recinto, para somar mais pontos.",
+    "complexidade": null,
+    "notas": "PDF PT-BR hospedado no comparajogos.com.br (loja, não a editora); parece só a página de regras dos recintos, conferir se está completo. Jogo publicado no Brasil pela Meeple BR. | Manual PT: boardgamesbot.com. | Trocado pelo manual completo do boardgamesbot (o anterior, do comparajogos, parecia incompleto)."
+  },
+  {
+    "ludopedia": "cat-and-the-tower",
+    "video": "https://www.youtube.com/watch?v=731VHP-ak2g",
+    "video_titulo": "O Gato e a Torre - Como Jogar",
+    "video_canal": "Romir Play House",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Cooperem para empilhar paredes e andares de papel numa torre e levar o gatinho até as estrelas sem derrubar tudo.",
+    "complexidade": null,
+    "notas": "Nenhum PDF de manual encontrado."
+  },
+  {
+    "ludopedia": "spyfall",
+    "video": "https://www.youtube.com/watch?v=bB1FUmSwuyM",
+    "video_titulo": "Spyfall - Como Jogar",
+    "video_canal": "Romir Play House",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Todos conhecem o local secreto, menos o espião. Façam perguntas para descobri-lo, ou ele tenta adivinhar o lugar.",
+    "complexidade": null,
+    "notas": "Edição brasileira pela PaperGames (segundo a busca). Sem PDF PT; só achado manual em inglês."
+  },
+  {
+    "ludopedia": "witchstone",
+    "video": "https://www.youtube.com/watch?v=qYi5fRl2yus",
+    "video_titulo": "Witchstone - Regras - Aprenda em Minutos",
+    "video_canal": "3DÜs",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Misture ingredientes e lance feitiços numa trilha de pedras para completar poções e acumular pontos de vitória.",
+    "complexidade": null,
+    "notas": "Edição brasileira pela Conclave. Sem PDF PT encontrado."
+  },
+  {
+    "ludopedia": "oak",
+    "video": "https://www.youtube.com/watch?v=l9BkCbvFwww",
+    "video_titulo": "Oak -  Regras e Gameplay (Ative Legendas KLINGON)",
+    "video_canal": "Covil dos Jogos",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Lidere uma ordem de druidas, alocando trabalhadores e cultivando carvalhos para ganhar mais pontos que os rivais.",
+    "complexidade": null,
+    "notas": "Lançamento brasileiro pela Grok Games. Sem PDF PT encontrado. Vídeo traz legendas ativáveis; conferir o idioma do áudio."
+  },
+  {
+    "ludopedia": "scout",
+    "video": "https://www.youtube.com/watch?v=kI86Yknl3-M",
+    "video_titulo": "Como jogar Scout (ver observação na descrição)",
+    "video_canal": "Sávio Explica",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/scout/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Jogue sequências ou grupos mais fortes que os da mesa, ou recrute cartas, sem reordenar a mão. Vence quem pontuar mais",
+    "complexidade": null,
+    "notas": "Galápagos Jogos publica no Brasil. Vídeo diz 'ver observação na descrição' (pode ter ressalva de regra); conferir. Sem PDF PT encontrado. | Manual PT: boardgamesbot.com."
+  },
+  {
+    "ludopedia": "tacta",
+    "video": "https://www.youtube.com/watch?v=T2Nh-pRNQ3o",
+    "video_titulo": "TACTA: Como Jogar e Regras Completas (Board Game)",
+    "video_canal": "Mesa Secreta",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Gire e sobreponha suas cartas para cobrir as formas dos rivais e proteger as suas. Vence quem tiver mais pontos visíveis",
+    "complexidade": null,
+    "notas": "Sem PDF PT encontrado; busca não confirmou editora brasileira nem edição 2025."
+  },
+  {
+    "ludopedia": "caiu-perdeu",
+    "video": "https://www.youtube.com/watch?v=mGOuXLhFJM0",
+    "video_titulo": "Como jogar Caiu Perdeu (\"Jenga\")",
+    "video_canal": "Sávio Explica",
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Retire blocos de madeira da torre e empilhe no topo sem derrubá-la. Quem derruba, perde.",
+    "complexidade": null,
+    "notas": "Versão da Pais & Filhos (Jenga-like). Sem PDF; regras vêm no encarte da caixa."
+  },
+  {
+    "ludopedia": "odin",
+    "video": "https://www.youtube.com/watch?v=5lYjz1Uvp_w",
+    "video_titulo": "Regras - Odin (Como Jogar)",
+    "video_canal": "Casal dos Jogos",
+    "manual_pdf": null,
+    "manual_pdf_en": "https://helvetiq.com/media/hexaattachment/products/attachments/Odin_Rules_EN.pdf",
+    "descricao": "Baixe cartas maiores que as da mesa e livre-se delas primeiro, jogando uma carta a mais ou combinações mais altas.",
+    "complexidade": null,
+    "notas": "Edição brasileira pela PaperGames (segundo a busca); manual EN é da Helvetiq (original). Sem PDF PT."
+  },
+  {
+    "ludopedia": "taco-cat-goat-cheese-pizza-on-the-flip-side",
+    "video": "https://www.youtube.com/watch?v=3FpsL_VlmY4",
+    "video_titulo": "Taco Gato Cabra Queijo Pizza: ao Contrário - Como Jogar e Unboxing",
+    "video_canal": "Romir Play House",
+    "manual_pdf": "https://blueorangegames.eu/wp-content/uploads/2023/05/TacoBack-Rules-PT.pdf",
+    "manual_pdf_en": null,
+    "descricao": "Diga as cinco palavras na ordem e bata na pilha quando a carta combinar. O último a bater pega todas as cartas.",
+    "complexidade": null,
+    "notas": "Manual PT é de Portugal (Blue Orange, 'TacoBack'), não PT-BR; confere com a edição 'ao Contrário' pelo nome, mas conferir se as regras batem com a caixa. Vídeo da Romir Play House mostra unboxing da edição."
+  }
 ]

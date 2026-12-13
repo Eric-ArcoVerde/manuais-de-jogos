@@ -1,123 +1,123 @@
 [
- {
-  "ludopedia": "trio",
-  "video": "https://www.youtube.com/watch?v=eB8bGbm5KNY",
-  "video_titulo": "Regras - TRIO (Como Jogar)",
-  "video_canal": "Casal dos Jogos",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Ache trios de cartas iguais virando cartas da mesa e das mãos dos rivais, na base da memória.",
-  "complexidade": null,
-  "notas": "Manual PT não encontrado online (edições PaperGames/Devir/Ludicus). Outro vídeo PT: knvumPIEQWU (3DÜs). Título/canal confirmados via oEmbed; conteúdo não assistido."
- },
- {
-  "ludopedia": "mogel-motte-cheating-moth",
-  "video": null,
-  "video_titulo": null,
-  "video_canal": null,
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Livre-se das cartas antes dos outros, trapaceando sem que o inseto vigia perceba.",
-  "complexidade": null,
-  "notas": "Sem vídeo PT-BR nem manual PT. Regras originais em alemão (Schmidt Spiele) existem, mas o link não foi confirmado (404)."
- },
- {
-  "ludopedia": "dnup",
-  "video": null,
-  "video_titulo": null,
-  "video_canal": null,
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Jogo rápido de descarte em rodadas; quem juntar quatro fichas forma a palavra dnup e vence.",
-  "complexidade": null,
-  "notas": "Lançamento 2026 (Space Cowboys/Asmodee, França). Sem material PT-BR encontrado; descrição baseada em páginas francesas, confirmar."
- },
- {
-  "ludopedia": "that-s-not-a-hat",
-  "video": "https://www.youtube.com/watch?v=uaebI3qEtdk",
-  "video_titulo": "That's Not a Hat - Unboxing e Como Jogar",
-  "video_canal": "Romir Play House",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Passe presentes virados para baixo, lembre o que cada um recebeu e blefe para não ser pego.",
-  "complexidade": null,
-  "notas": "Galápagos publica no Brasil. Manual PT não encontrado. Vídeo inclui unboxing. Conteúdo não assistido."
- },
- {
-  "ludopedia": "how-dare-you",
-  "video": null,
-  "video_titulo": null,
-  "video_canal": null,
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Jogo de cartas de perguntas e respostas bem-humorado para animar a mesa.",
-  "complexidade": null,
-  "notas": "Quase nada encontrado: descrição incerta (só um título de loja sugere perguntas e respostas); revisar manualmente. Sem vídeo nem manual."
- },
- {
-  "ludopedia": "the-mind",
-  "video": "https://www.youtube.com/watch?v=lQTZFfNJmPw",
-  "video_titulo": "The Mind - Como Jogar",
-  "video_canal": "Romir Play House",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Em silêncio, a equipe joga as cartas em ordem crescente confiando na sincronia mental.",
-  "complexidade": null,
-  "notas": "Alternativa PT: BPapYXw2_YY (VemKaJogar). Manual PT só em hospedagem de terceiros (ludoteca.spleituras.org.br/arquivos/jogos-32-regras-the-mind.pdf), que retornou 403 ao curl; não confirmado nem oficial."
- },
- {
-  "ludopedia": "bohnanza",
-  "video": "https://www.youtube.com/watch?v=fbBDx9oiItc",
-  "video_titulo": "Bohnanza - Como Jogar",
-  "video_canal": "Romir Play House",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Plante feijões, negocie cartas com os outros jogadores e colha para ganhar moedas.",
-  "complexidade": null,
-  "notas": "Edição brasileira PaperGames. Alternativa PT: DRAYoHKSGSU (NerdVannaTV). Manual PT não encontrado; regras EN Amigo em blog.amigo-spiele.de/content/ap/rule/02200-GB-AmigoRule.pdf não verificado."
- },
- {
-  "ludopedia": "ito",
-  "video": null,
-  "video_titulo": null,
-  "video_canal": null,
-  "manual_pdf": null,
-  "manual_pdf_en": "https://arcanewonders.com/wp-content/uploads/2024/09/ito_Rules_V2.pdf",
-  "descricao": "Cada um dá dicas sobre seu número secreto num tema, e o grupo ordena as cartas sem ver os valores.",
-  "complexidade": null,
-  "notas": "Sem vídeo PT-BR nem manual PT. Manual EN: Arcane Wonders v2 (200 application/pdf). Don't Panic Games tem PDF em outro idioma (provável FR)."
- },
- {
-  "ludopedia": "super-trunfo-mitologia-grega",
-  "video": null,
-  "video_titulo": null,
-  "video_canal": null,
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Compare atributos de personagens da mitologia grega e conquiste as cartas dos rivais.",
-  "complexidade": "facil",
-  "notas": "Complexidade estimada pelo tipo (Super Trunfo clássico, comparação de atributos); sem BGG. Sem vídeo nem manual específicos encontrados (Grow)."
- },
- {
-  "ludopedia": "uno-show-em-no-mercy",
-  "video": "https://www.youtube.com/watch?v=rtvRdr5c-og",
-  "video_titulo": "UNO NO MERCY - Regras - Aprenda em Minutos",
-  "video_canal": "3DÜs",
-  "manual_pdf": null,
-  "manual_pdf_en": "https://service.mattel.com/instruction_sheets/HVW18-Eng.pdf",
-  "descricao": "UNO mais cruel: acumule compras enormes e saia do jogo ao chegar a 25 cartas.",
-  "complexidade": null,
-  "notas": "Mattel. Alternativa PT: 4pxrqN_S5mI (VemKaJogar, resumo). Manual PT não encontrado; folha oficial HVW18 em inglês."
- },
- {
-  "ludopedia": "uno",
-  "video": "https://www.youtube.com/watch?v=SS1vowiDgeU",
-  "video_titulo": "Como jogar Uno",
-  "video_canal": "Sávio Explica",
-  "manual_pdf": null,
-  "manual_pdf_en": null,
-  "descricao": "Combine cor ou número, use cartas de ação e seja o primeiro a ficar sem cartas gritando UNO.",
-  "complexidade": null,
-  "notas": "Alternativa PT: lZbSlbpe8f4 (PietroTheBest, regras oficiais). Manual PT oficial não confirmado."
- }
+  {
+    "ludopedia": "trio",
+    "video": "https://www.youtube.com/watch?v=eB8bGbm5KNY",
+    "video_titulo": "Regras - TRIO (Como Jogar)",
+    "video_canal": "Casal dos Jogos",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/trio/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Ache trios de cartas iguais virando cartas da mesa e das mãos dos rivais, na base da memória.",
+    "complexidade": null,
+    "notas": "Manual PT não encontrado online (edições PaperGames/Devir/Ludicus). Outro vídeo PT: knvumPIEQWU (3DÜs). Título/canal confirmados via oEmbed; conteúdo não assistido. | Manual PT: boardgamesbot.com."
+  },
+  {
+    "ludopedia": "mogel-motte-cheating-moth",
+    "video": null,
+    "video_titulo": null,
+    "video_canal": null,
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Livre-se das cartas antes dos outros, trapaceando sem que o inseto vigia perceba.",
+    "complexidade": null,
+    "notas": "Sem vídeo PT-BR nem manual PT. Regras originais em alemão (Schmidt Spiele) existem, mas o link não foi confirmado (404)."
+  },
+  {
+    "ludopedia": "dnup",
+    "video": null,
+    "video_titulo": null,
+    "video_canal": null,
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Jogo rápido de descarte em rodadas; quem juntar quatro fichas forma a palavra dnup e vence.",
+    "complexidade": null,
+    "notas": "Lançamento 2026 (Space Cowboys/Asmodee, França). Sem material PT-BR encontrado; descrição baseada em páginas francesas, confirmar."
+  },
+  {
+    "ludopedia": "that-s-not-a-hat",
+    "video": "https://www.youtube.com/watch?v=uaebI3qEtdk",
+    "video_titulo": "That's Not a Hat - Unboxing e Como Jogar",
+    "video_canal": "Romir Play House",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/that-s-not-a-hat/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Passe presentes virados para baixo, lembre o que cada um recebeu e blefe para não ser pego.",
+    "complexidade": null,
+    "notas": "Galápagos publica no Brasil. Manual PT não encontrado. Vídeo inclui unboxing. Conteúdo não assistido. | Manual PT: boardgamesbot.com."
+  },
+  {
+    "ludopedia": "how-dare-you",
+    "video": null,
+    "video_titulo": null,
+    "video_canal": null,
+    "manual_pdf": "https://jogosfantasticos.com.br/wp-content/uploads/2026/07/nem_a_pato_manual.pdf",
+    "manual_pdf_en": null,
+    "descricao": "Jogo de cartas de perguntas e respostas bem-humorado para animar a mesa.",
+    "complexidade": null,
+    "notas": "Quase nada encontrado: descrição incerta (só um título de loja sugere perguntas e respostas); revisar manualmente. Sem vídeo nem manual. | Manual PT: jogosfantasticos.com.br."
+  },
+  {
+    "ludopedia": "the-mind",
+    "video": "https://www.youtube.com/watch?v=lQTZFfNJmPw",
+    "video_titulo": "The Mind - Como Jogar",
+    "video_canal": "Romir Play House",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/the-mind/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Em silêncio, a equipe joga as cartas em ordem crescente confiando na sincronia mental.",
+    "complexidade": null,
+    "notas": "Alternativa PT: BPapYXw2_YY (VemKaJogar). Manual PT só em hospedagem de terceiros (ludoteca.spleituras.org.br/arquivos/jogos-32-regras-the-mind.pdf), que retornou 403 ao curl; não confirmado nem oficial. | Manual PT: boardgamesbot.com."
+  },
+  {
+    "ludopedia": "bohnanza",
+    "video": "https://www.youtube.com/watch?v=fbBDx9oiItc",
+    "video_titulo": "Bohnanza - Como Jogar",
+    "video_canal": "Romir Play House",
+    "manual_pdf": "https://www.boardgamesbot.com/assets/games-library/bohnanza/manual_pt_br.pdf?raw=1",
+    "manual_pdf_en": null,
+    "descricao": "Plante feijões, negocie cartas com os outros jogadores e colha para ganhar moedas.",
+    "complexidade": null,
+    "notas": "Edição brasileira PaperGames. Alternativa PT: DRAYoHKSGSU (NerdVannaTV). Manual PT não encontrado; regras EN Amigo em blog.amigo-spiele.de/content/ap/rule/02200-GB-AmigoRule.pdf não verificado. | Manual PT: boardgamesbot.com."
+  },
+  {
+    "ludopedia": "ito",
+    "video": null,
+    "video_titulo": null,
+    "video_canal": null,
+    "manual_pdf": null,
+    "manual_pdf_en": "https://arcanewonders.com/wp-content/uploads/2024/09/ito_Rules_V2.pdf",
+    "descricao": "Cada um dá dicas sobre seu número secreto num tema, e o grupo ordena as cartas sem ver os valores.",
+    "complexidade": null,
+    "notas": "Sem vídeo PT-BR nem manual PT. Manual EN: Arcane Wonders v2 (200 application/pdf). Don't Panic Games tem PDF em outro idioma (provável FR)."
+  },
+  {
+    "ludopedia": "super-trunfo-mitologia-grega",
+    "video": null,
+    "video_titulo": null,
+    "video_canal": null,
+    "manual_pdf": null,
+    "manual_pdf_en": null,
+    "descricao": "Compare atributos de personagens da mitologia grega e conquiste as cartas dos rivais.",
+    "complexidade": "facil",
+    "notas": "Complexidade estimada pelo tipo (Super Trunfo clássico, comparação de atributos); sem BGG. Sem vídeo nem manual específicos encontrados (Grow)."
+  },
+  {
+    "ludopedia": "uno-show-em-no-mercy",
+    "video": "https://www.youtube.com/watch?v=rtvRdr5c-og",
+    "video_titulo": "UNO NO MERCY - Regras - Aprenda em Minutos",
+    "video_canal": "3DÜs",
+    "manual_pdf": null,
+    "manual_pdf_en": "https://service.mattel.com/instruction_sheets/HVW18-Eng.pdf",
+    "descricao": "UNO mais cruel: acumule compras enormes e saia do jogo ao chegar a 25 cartas.",
+    "complexidade": null,
+    "notas": "Mattel. Alternativa PT: 4pxrqN_S5mI (VemKaJogar, resumo). Manual PT não encontrado; folha oficial HVW18 em inglês."
+  },
+  {
+    "ludopedia": "uno",
+    "video": "https://www.youtube.com/watch?v=SS1vowiDgeU",
+    "video_titulo": "Como jogar Uno",
+    "video_canal": "Sávio Explica",
+    "manual_pdf": "https://jogosfantasticos.com.br/wp-content/uploads/2025/07/uno_manual.pdf",
+    "manual_pdf_en": null,
+    "descricao": "Combine cor ou número, use cartas de ação e seja o primeiro a ficar sem cartas gritando UNO.",
+    "complexidade": null,
+    "notas": "Alternativa PT: lZbSlbpe8f4 (PietroTheBest, regras oficiais). Manual PT oficial não confirmado. | Manual PT: jogosfantasticos.com.br. | Manual escaneado (4 páginas): idioma não conferido."
+  }
 ]

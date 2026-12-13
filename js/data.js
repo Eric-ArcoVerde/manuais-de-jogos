@@ -82,6 +82,10 @@ export function validarLinhas(linhas, avisar = console.warn) {
 
   linhas.forEach((linha, i) => {
     const numero = i + 2; // linha 1 é o cabeçalho
+    // Linha vazia (só com a caixa de seleção de "disponivel"): pula sem aviso.
+    const preenchidas = Object.entries(linha)
+      .filter(([coluna, valor]) => coluna !== 'disponivel' && texto(valor));
+    if (!preenchidas.length) return;
     const nome = texto(linha.nome);
     const jogadoresMin = inteiroPositivo(linha.jogadores_min);
     const jogadoresMax = inteiroPositivo(linha.jogadores_max);
