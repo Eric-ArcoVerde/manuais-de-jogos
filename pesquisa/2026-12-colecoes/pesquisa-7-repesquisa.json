@@ -1,0 +1,22 @@
+[
+  {"ludopedia":"fliptoons","video":"https://www.youtube.com/watch?v=7IDoNgLFYF8","video_titulo":"Fliptoons - Como Jogar","video_canal":"Romir Play House",
+   "video_en":"https://www.youtube.com/watch?v=Evx3JDWIXi8",
+   "manual_pdf":null,"manual_pdf_en":"https://cdn.shopify.com/s/files/1/0525/7753/4134/files/FT_Rulebook_10_reduced.pdf?v=1747929807",
+   "descricao":"Vire cartas numa grade, some fama e contrate novos personagens para chegar a 30 pontos antes dos outros.","complexidade":null,
+   "notas":"Video PT: Romir Play House (idioma PT-BR nao verificado em audio, titulo em portugues; oEmbed ok). video_en: 'Fliptoons + Big Button Expansion - How to Play' (Meeple University, oEmbed ok). Manual PT: nao existe edicao PT conhecida; boardgamesbot (fliptoons, flip-toons) devolve HTML. PDF EN oficial da Thunderworks (%PDF ok). Tambem existe tutorial BGA em video (nCwG4Fl6IUI)."},
+  {"ludopedia":"mogel-motte-cheating-moth","video":null,"video_titulo":null,"video_canal":null,
+   "video_en":"https://www.youtube.com/watch?v=c-hI218c5Mw",
+   "manual_pdf":null,"manual_pdf_en":null,
+   "descricao":"Livre-se das cartas antes dos outros e trapaceie sem ser pego pelo percevejo guardiao.","complexidade":null,
+   "notas":"Sem video em portugues achado (buscas YouTube por 'Traca Batoteira' so trouxeram videos nao relacionados; pagina da Devir PT sem video/PDF; playlist 'Tutoriais Essenciais DEVIR' nao pude listar). Editora: Devir (BR/PT). boardgamesbot slugs testados devolvem HTML. PDF oficial Schmidt Spiele (40862_MogelMotte.pdf) deu 404; sem PDF PT/EN confirmado. video_en: 'How to Play - Cheating Moth' (Changeling Gaming How to Play, oEmbed ok). Regras em texto EN: https://rulespal.com/cheating-moth/rulebook (pagina, nao PDF; 200 ok). Existe video alemao oficial Schmidt Spiele (aBaatyA0VGo), nao serve. Sugestao: pedir o manual a Devir ou usar o livreto da caixa."},
+  {"ludopedia":"ito","video":"https://www.youtube.com/watch?v=_tC9nvS20aM","video_titulo":"ito - Como Jogar","video_canal":"Romir Play House",
+   "video_en":"https://www.youtube.com/watch?v=bgexM3PBFvE",
+   "manual_pdf":null,"manual_pdf_en":"https://arcanewonders.com/wp-content/uploads/2024/09/ito_Rules_V2.pdf",
+   "descricao":"Cada um recebe um numero secreto e dá dicas de tema para o grupo ordenar todos do menor ao maior.","complexidade":null,
+   "notas":"Edicao BR: Meeple BR. Video PT de canal PT-BR (titulo 'Como Jogar', oEmbed ok); alternativas PT: 'Conheca Ito - Como Jogar + Review' (RIk91JBzBEo) e 'Ito - Regras e Gameplay' (q66fBu4dAXc), nao conferidas no oEmbed. video_en: 'ITO - How to Play in 3 minutes - Arcane Wonders' (BoardgameNinja, oEmbed ok); outra EN: Meeple University 4Vo1kUkSjII. Manual PT da Meeple BR nao achado; boardgamesbot 'ito' devolve HTML. PDF EN oficial Arcane Wonders V2 (%PDF ok)."},
+  {"ludopedia":"happy-little-dinosaurs","video":null,"video_titulo":null,"video_canal":null,
+   "video_en":"https://www.youtube.com/watch?v=wffczBBvbOo",
+   "manual_pdf":null,"manual_pdf_en":"https://www.dover.nh.gov/Assets/government/city-operations/library/borrow/library-of-things/Happy_Little_Dinosaurs-Rules_v5.pdf",
+   "descricao":"Dinossauros jogam cartas de pontos para escapar de desastres; chegue a 50 pontos ou seja o ultimo de pe.","complexidade":null,
+   "notas":"Sem video nem manual em portugues; nao achei edicao BR (Galapagos nao confirmada) nem PT. boardgamesbot devolve HTML. video_en: 'How to Play: Happy Little Dinosaurs' (Gamer's Genie, oEmbed ok); tambem existe 'Happy Little Dinosaurs - How to Play' da Asmodee Netherlands (M5F-Z7pkLko), provavelmente em holandes. PDF EN: copia 'Rules v5' hospedada por biblioteca de Dover NH (%PDF ok, nao e site da editora); regras oficiais em HTML: https://www.unstablegames.com/pages/happy-little-dinosaurs-rules. PDFs oficiais Asmodee em espanhol (https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/Dino-Rules_AMS.pdf) e frances (https://shop.asmodee.ca/img/product/description/FR-HAPPY_LITTLE_DINOSAUR-REGLES-low.pdf), nao verificados por curl. O jogo do Joao e em ingles (dependente de idioma)."}
+]
