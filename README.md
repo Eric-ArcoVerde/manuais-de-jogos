@@ -63,7 +63,9 @@ Teste um QR com o celular antes de imprimir tudo.
 
 ## Dúvidas com o NotebookLM
 
-Cada jogo pode ter um notebook no [NotebookLM](https://notebooklm.google.com) com o vídeo e o manual como fontes. Compartilhe o notebook com "qualquer pessoa com o link" e cole o link na coluna `notebooklm`. Quem for perguntar precisa estar logado numa conta Google.
+Cada jogo pode ter um notebook no [NotebookLM](https://notebooklm.google.com), que agora se chama Gemini Notebook, com o vídeo e o manual como fontes. Compartilhe o notebook com "qualquer pessoa com o link", sem permitir cópias, e cole o link na coluna `notebooklm`. Quem for perguntar precisa estar logado numa conta Google.
+
+Com o Claude: peça *"crie os notebooks dos jogos disponíveis"*. A skill `criar-notebooks` cria os notebooks pelo Chrome, pede sua confirmação antes de compartilhar e preenche a coluna `notebooklm`.
 
 ## Adicionar uma coleção nova de jogos (com o Claude)
 
