@@ -10,7 +10,9 @@ Resultado: `pesquisa/<AAAA-MM-nome-do-lote>/planilha.csv`, pronto para importar 
 ## 1. Combinar as regras com o usuário (antes de pesquisar)
 
 Pergunte (AskUserQuestion), a não ser que ele já tenha dito:
-- Os novos jogos entram escondidos (`disponivel` = FALSE, caixa de seleção desmarcada na planilha); ele marca os que forem à festa. O site aceita TRUE/VERDADEIRO/sim como disponível.
+- Os novos jogos entram escondidos (`disponivel` = FALSE, caixa de seleção desmarcada na planilha); ele marca os que forem à festa. Se ele disser que os jogos já vão à festa, use `--disponiveis` no passo 4 (TRUE). O site aceita TRUE/VERDADEIRO/sim como disponível.
+- Jogo que já está na planilha (mesmo slug da Ludopedia) não vira linha nova: só acrescente o novo dono na linha existente (ex.: "Gustavo e Tadeu") e marque `disponivel` se for à festa. Slug repetido quebra o QR.
+- Se a Ludopedia tiver mais de uma edição (1ª/2ª), escolha a publicada no Brasil e avise o usuário qual usou.
 - Expansões entram como linhas próprias? (padrão da 1ª leva: sim)
 - Nome a usar em `dono` para cada usuário da Ludopedia (ex.: gustavohperez77 → "Gustavo", biazottoj → "João Biazotto").
 
@@ -43,17 +45,18 @@ Se o tipo `pesquisador-jogos` ainda não estiver disponível na sessão (arquivo
 ## 4. Montar o CSV e revisar
 
 ```
-node scripts/montar-planilha.mjs pesquisa/<lote>
+node scripts/montar-planilha.mjs pesquisa/<lote>            # entram escondidos (FALSE)
+node scripts/montar-planilha.mjs pesquisa/<lote> --disponiveis   # entram visíveis (TRUE)
 ```
 
 Antes ou depois dos agentes, cruze os slugs com `https://www.boardgamesbot.com/sitemap-manuals.xml` (entradas `assets/games-library/<slug>/manual_pt_br.pdf`; use o link com `?raw=1`, que é o PDF direto; confira `%PDF` no início). Na 1ª leva isso achou 25 manuais PT que os agentes não tinham achado.
 
-Ele usa a mesma validação do site, gera slugs explícitos (QR estáveis), marca `disponivel = FALSE` e acrescenta colunas extras de revisão (`manual_pdf_en`, `video_titulo`, `ludopedia`, `notas`) que o site ignora. Leia os avisos; confira por amostragem alguns links de vídeo/manual. Diga ao usuário quantos ficaram sem vídeo/manual.
+Ele usa a mesma validação do site, gera slugs explícitos (QR estáveis), marca `disponivel = FALSE` (ou TRUE com `--disponiveis`) e acrescenta colunas extras de revisão (`manual_pdf_en`, `video_titulo`, `ludopedia`, `notas`) que o site ignora. Leia os avisos; confira por amostragem alguns links de vídeo/manual. Diga ao usuário quantos ficaram sem vídeo/manual.
 
 ## 5. Importar na planilha (o usuário faz)
 
 A conta conectada ao Drive pode não ter permissão de edição; nesse caso o usuário importa:
 - Planilha vazia: Arquivo → Importar → Upload → `planilha.csv` → **Substituir a página atual**; renomeie a aba para `jogos` se preciso.
 - Planilha já com jogos: **Anexar à página atual** e depois apague a linha de cabeçalho repetida que entra no meio.
-- A coluna `disponivel` é caixa de seleção: depois de importar, selecione as células novas dessa coluna e use Inserir → Caixa de seleção (FALSE vira caixa desmarcada).
+- A coluna `disponivel` é caixa de seleção: depois de importar, selecione as células novas dessa coluna e use Inserir → Caixa de seleção (FALSE vira caixa desmarcada, TRUE marcada).
 - Depois: rodar `npm run backup` e commitar `data/jogos.json`.

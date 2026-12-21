@@ -1,0 +1,8 @@
+{ "jogos": [
+  ["solstis", "Solstis", "Eric", 2, 2, 15, 1.5, 0, "2024", 66158],
+  ["everdell", "Everdell", "Tadeu", 1, 4, 90, 2.9, 0, "2018", 16788],
+  ["sheriff-of-nottingham-2nd-edition", "Sheriff of Nottingham", "Tadeu", 3, 6, 60, 1.7, 0, "2020", 24699],
+  ["exploding-kittens", "Exploding Kittens", "Tadeu", 2, 5, 15, 1.2, 0, "2015", 7007],
+  ["matryoshka", "Matryoshka", "Tadeu", 3, 5, 20, 1.6, 0, "2016", 10557],
+  ["unstable-unicorns", "Unstable Unicorns", "Tadeu", 2, 8, 45, 1.8, 0, "2017", 15264]
+] }

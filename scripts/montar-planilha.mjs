@@ -1,21 +1,24 @@
 // Junta os dados da Ludopedia com a pesquisa dos subagentes e gera um CSV
 // pronto para importar na planilha (aba "jogos").
 //
-// Uso: node scripts/montar-planilha.mjs pesquisa/<pasta-do-lote>
+// Uso: node scripts/montar-planilha.mjs pesquisa/<pasta-do-lote> [--disponiveis]
 //
 // A pasta deve ter:
 //   ludopedia.json   → { jogos: [[ludopedia, nome, dono, jmin, jmax, duracao, peso, expansao, ano, capa_id], ...] }
 //   pesquisa-*.json  → resultados do agente pesquisador-jogos (.claude/agents/pesquisador-jogos.md)
-// E gera: planilha.csv (todos com disponivel = FALSE, caixa desmarcada, para você liberar os que forem à festa).
+// E gera: planilha.csv (todos com disponivel = FALSE, caixa desmarcada, para você liberar os que forem à festa;
+// com --disponiveis, todos entram como TRUE, caixa marcada).
 
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import Papa from 'papaparse';
 import { gerarSlug, validarLinhas } from '../js/data.js';
 
-const pasta = process.argv[2];
+const args = process.argv.slice(2);
+const pasta = args.find((a) => !a.startsWith('--'));
+const DISPONIVEL = args.includes('--disponiveis') ? 'TRUE' : 'FALSE';
 if (!pasta) {
-  console.error('Uso: node scripts/montar-planilha.mjs pesquisa/<pasta-do-lote>');
+  console.error('Uso: node scripts/montar-planilha.mjs pesquisa/<pasta-do-lote> [--disponiveis]');
   process.exit(1);
 }
 
@@ -71,8 +74,8 @@ const linhas = ludopedia.map(([id, nome, dono, jmin, jmax, duracao, peso, expans
     notebooklm: '',
     dono,
     imagem: capa ? CAPA(capa) : '',
-    // FALSE vira caixa de seleção desmarcada na planilha (Inserir → Caixa de seleção).
-    disponivel: 'FALSE',
+    // TRUE/FALSE viram caixa de seleção marcada/desmarcada na planilha (Inserir → Caixa de seleção).
+    disponivel: DISPONIVEL,
     // Colunas extras: o site ignora, mas ajudam a revisar na planilha.
     manual_pdf_en: p.manual_pdf_en || '',
     video_titulo: p.video_titulo ? `${p.video_titulo} (${p.video_canal || '?'})` : '',
