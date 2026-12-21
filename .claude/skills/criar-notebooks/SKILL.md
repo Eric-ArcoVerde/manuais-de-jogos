@@ -50,13 +50,13 @@ Para cada notebook:
 
 ## 3. Pôr os links na planilha
 
-A planilha de edição está no `BRIEFING.md` / memória do projeto. Abra-a no Chrome e siga três passos:
+A planilha é a "Noite de Jogos 2026", no Google Drive do Eric. Abra-a pelo Drive no Chrome dele (o link de edição não fica no repositório, que é público). O `CLAUDE.md` explica como editar células pelo navegador. Siga três passos:
 
 1. **Ordem atual das linhas.** Busque pela mesma origem, com o login do usuário:
    `fetch('/spreadsheets/d/<id>/gviz/tq?tqx=out:csv&gid=0')`.
    Ache a linha de cada slug (coluna B). A coluna `notebooklm` é a **J**.
    Confirme que a célula está vazia antes de escrever.
-2. **Escrever cada link.** Clique na caixa de nome (≈50,113), digite `J<linha>` e Enter. Depois digite o link e Enter. Teste em uma célula antes de fazer todas.
+2. **Escrever cada link.** Clique na caixa de nome (ache com `find` "Caixa de nome"; o clique por coordenada falha logo depois de a página carregar), digite `J<linha>` e Enter. Depois digite o link e Enter. Teste em uma célula antes de fazer todas.
 3. **Conferir.** Leia o CSV de novo (com `&t=Date.now()`) e confirme que cada link ficou na linha do slug certo.
 
 O site mostra o botão **💬 Tirar dúvida** quando `notebooklm` está preenchido. A planilha publicada leva ~5 min para refletir a mudança.
